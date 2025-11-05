@@ -1,0 +1,11 @@
+.venv/*
+venv/*
+downloads/*
+Dataset/*
+dirname/*
+new_model_name/*
+publicDatasets/*
+__pycache__/*
+*.pyc
+checklist.sh
+TrafficLLM/test/*
